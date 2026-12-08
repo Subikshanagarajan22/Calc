@@ -1,0 +1,19 @@
+.cal
+{
+    width: 180px;
+    padding:20px;
+    border: 2px solid black;
+    gap: 15px;
+    background:linear-gradient(purple,pink,red);
+    border-radius: 3px ;
+}
+button
+{
+    border:100% solid black;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 100%;
+    width:40px;
+    height:48px;
+    box-shadow: 2px 3px black;
+}
